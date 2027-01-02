@@ -67,6 +67,7 @@ DELTA_FIELDS = {
     "annotations",
     "reasoning_content",
     "reasoning",
+    "channel",
 }
 RETRY_WAITS = (5, 15, 30, 60, 120)
 FINISH_MARGIN_SEC = 180

@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2027-01-02T13:02:36Z",
+  "harness": {
+    "name": "veritas-ple",
+    "model_api": "openai-compatible/openai/gpt-oss-120b",
+    "tree": "49e2c921e96ab2da78a6ecf0bd32820e58d25d7767c264c9cdf4bbfe1a7a542b",
+    "files": {
+      ".gitattributes": "100644 76069b3c1f0fd36ab61d4466a9603f0f79ee2c08",
+      ".gitignore": "100644 b5ac4383af89a02e3e4b95471af256e6acc81324",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100644 51bbae65b35e9127e3e8963d52a9f9946b0de4d2",
+      "harness.py": "100644 9ac28f9488411fe4b80d701056b80385c561c3d6",
+      "requirements.txt": "100644 d4ebc2e2835d5615133b39da8a1cddf16cd323fb",
+      "serve.py": "100644 04f7c79c1286c58b6872bff05af4f9ca5488f254",
+      "submission.yaml": "100644 632b0d07d4a32fa00df8ed490ab5dd6d6d67497e",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "veritas/__init__.py": "100644 507ce2db961502ca8a5437c22e6cdcdb33264a38",
+      "veritas/constraint_compiler.py": "100644 fe1660f785f15d10a4f4f95457937d0f831f6a8a",
+      "veritas/engine.py": "100644 0b047d37f57b3581445bdd30c2082b2b6001da00",
+      "veritas/mcp_router.py": "100644 4aad63807c4c43fb01484651179ca0ab0bb26bb5",
+      "veritas/pre_completion_gate.py": "100644 616b09f8ea6a2bf21b1a0cfa6defd666d4352d4d",
+      "veritas/reasoning_sandwich.py": "100644 0a40e561784cec89d84841265b45ca9f5252d803",
+      "veritas/reflex_recovery.py": "100644 564dba923ec634cb1885db30eefa8f3af9a4e40b",
+      "veritas/safety.py": "100644 455acd0b987e39f9e739327122458d98d276ecf6",
+      "veritas/verify_gates.py": "100644 3be241a8176e725d697f682f8107b0b3dfae9f1a"
+    },
+    "commit": "912fc7ccccefcebf9926476d8a4601f648fe1945",
+    "dirty": true
+  },
+  "tasks": {
+    "roof-deck-design": {
+      "run": "runs_groq2",
+      "trial": "roof-deck-design__Eg2LNoH",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "49e2c921e96ab2da78a6ecf0bd32820e58d25d7767c264c9cdf4bbfe1a7a542b",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "final_message": "567a7c37ceaa5e1150667d11730aeea404321c3b",
+      "deleted": [],
+      "skipped": []
+    },
+    "wind-diaphragm-shear": {
+      "run": "runs_groq2",
+      "trial": "wind-diaphragm-shear__vy25niD",
+      "ended": "harness: NonZeroAgentExitCodeError",
+      "reward": 0.0,
+      "tree": "49e2c921e96ab2da78a6ecf0bd32820e58d25d7767c264c9cdf4bbfe1a7a542b",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {},
+      "final_message": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
